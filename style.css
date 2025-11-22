@@ -1,0 +1,46 @@
+body {
+  background-image: url("https://media.istockphoto.com/id/2175700684/photo/abstract-glitter-background-bokeh-shallow-depth-of-field-selective-focus-loopable.jpg?s=612x612&w=0&k=20&c=s25Kvu5fo0bcBERHDHZN7r2sN7D27-n39x9S6ZRlFSM=");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 20;
+}
+
+
+img{
+  height: 400px;
+   border-radius: 5%;
+   border-image-outset: 5;
+   width: 400px;
+  filter: grayscale();
+}
+
+.container{
+   display: flex;
+  justify-content: center;
+  margin-top: 150px;
+}
+h3{
+  margin-top: 60px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+h1{
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+ font-size: 20;
+ font-style: italic;
+color: rgb(141, 19, 19);
+
+}
+p{
+  font-weight: bold;
+}
+
+.wish{
+    padding: 80px;
+    margin-left: 15px;
+    border-radius: 8px;
+   background-color: #1eac9977;
+}
+img:hover{
+  filter: none;
+}
